@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.pid
+.npmrc
+.env
+.DS_Store
+*.tgz
+.vscode/
+.idea/

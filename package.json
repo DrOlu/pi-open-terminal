@@ -1,0 +1,53 @@
+{
+  "name": "pi-open-terminal",
+  "version": "1.0.0",
+  "description": "Run pi remotely via Open Terminal - receive commands from remote connections with configurable port, API key, and auto-start support",
+  "license": "MIT",
+  "type": "module",
+  "author": "pi-community",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pi-community/pi-open-terminal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pi-community/pi-open-terminal/issues"
+  },
+  "homepage": "https://github.com/pi-community/pi-open-terminal#readme",
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "open-terminal",
+    "remote",
+    "api",
+    "server",
+    "terminal",
+    "bare-metal"
+  ],
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "README.md",
+    "AGENTS.md",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "pi": {
+    "extension": "./index.ts"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node test.mjs",
+    "verify": "bash verify.sh",
+    "prepublishOnly": "npm run build && npm run verify"
+  }
+}
